@@ -3,6 +3,7 @@ body{
   font-size: 2rem;
   font-family: sans-serif;
   background-color: black;
+  height: 300vh;
 }
 
 h1{
@@ -22,6 +23,7 @@ div{
 
 .parent{
     background-color: #555555;
+    position: relative;
 }
 
 .static{
@@ -38,8 +40,12 @@ div{
 
 .absolute{
     background-color: red;
+    position: absolute;
+    top: 10px;
 }
 
 .fixed{
     background-color: green;
+    position: fixed;
+    top: 75%;
 }

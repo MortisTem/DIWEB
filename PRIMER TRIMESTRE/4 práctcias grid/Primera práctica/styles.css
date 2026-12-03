@@ -1,0 +1,26 @@
+.contenedorNum{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto;
+    grid-gap: 5px;
+    padding: 10px;
+    
+}
+
+.celda{
+    background-color: yellow;
+    color: black;
+    font-size: 18px;
+    text-align: center;
+}
+
+.cel-1{
+    grid-column-end: span 28;
+}
+
+.cel-2{
+    grid-column-end: span 14;
+}
+
+.cel-3{
+    grid-column-end: span 14;
+}

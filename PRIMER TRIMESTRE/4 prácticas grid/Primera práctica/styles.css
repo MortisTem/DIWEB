@@ -17,10 +17,13 @@
     grid-column-end: span 28;
 }
 
-.cel-2{
+.cel-2, .cel-3{
+    grid-column-end: span 14;
     grid-column-end: span 14;
 }
 
-.cel-3{
-    grid-column-end: span 14;
+.cel-4, .cel-5, .cel-6{
+    grid-column-end: span 9;
 }
+
+

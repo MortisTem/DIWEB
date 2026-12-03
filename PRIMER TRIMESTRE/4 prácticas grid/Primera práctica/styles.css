@@ -1,28 +1,22 @@
 .contenedorNum{
     display: grid;
-    grid-template-columns: auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto auto;
-    grid-gap: 5px;
+    grid-template-columns: repeat(12, auto);
+    gap: 5px;
     padding: 10px;
-    
 }
 
-.celda{
+.contenedorNum > div{
     background-color: yellow;
     color: black;
     font-size: 18px;
     text-align: center;
+    padding: 2px;
 }
 
-.cel-1{
-    grid-column-end: span 28;
+.col-12{
+    grid-column: span 12;
 }
 
-.cel-2, .cel-3{
-    grid-column-end: span 14;
+.col-6{
+    grid-column: span 6;
 }
-
-.cel-4, .cel-5, .cel-6{
-    grid-column-end: span 9;
-}
-
-

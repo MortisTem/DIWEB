@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(97, 88, 88);
+}
+
+.contenedorNum{
+    display: grid;
+    grid-gap: 5px;
+    padding: 10px;
+    
+}
+
+.celda{
+    background-color: yellow;
+    color: black;
+    font-size: 18px;
+    text-align: center;
+}
+
+

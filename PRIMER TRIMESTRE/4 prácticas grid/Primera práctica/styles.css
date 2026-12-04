@@ -1,13 +1,13 @@
 .contenedorNum{
     display: grid;
-    grid-template-columns: repeat(12, auto);
+    grid-template-columns: repeat(12, 1fr);
     gap: 5px;
     padding: 10px;
 }
 
 .contenedorNum > div{
-    background-color: yellow;
-    color: black;
+    background-color: rgb(238, 199, 26);
+    color: white;
     font-size: 18px;
     text-align: center;
     padding: 2px;
@@ -19,4 +19,20 @@
 
 .col-6{
     grid-column: span 6;
+}
+
+.col-4{
+    grid-column: span 4;
+}
+
+.col-3{
+    grid-column: span 3;
+}
+
+.col-2{
+    grid-column: span 2;
+}
+
+.col-1{
+    grid-column: span 1;
 }

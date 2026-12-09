@@ -1,0 +1,30 @@
+.Contenedor{
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(13, 1fr);
+    height: 100vh;
+}
+
+header{
+    background-color: rgb(228, 89, 89);
+    grid-column: span 10;
+    grid-row: span 4;
+}
+
+aside{
+    background-color: rgb(230, 230, 25);
+    grid-column: span 4;
+    grid-row: span 6;
+}
+
+main{
+    background-color: rgb(143, 220, 243);
+    grid-column: span 6;
+    grid-row: span 6;
+}
+
+footer{
+    background-color: rgb(123, 199, 123);
+    grid-column: span 10;
+    grid-row: span 3;
+}

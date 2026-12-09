@@ -1,0 +1,52 @@
+.Contenedor{
+    display: flex;
+    flex-direction: column;
+    height: 800px;
+}
+
+header{
+    background-color: rgb(228, 89, 89);
+    flex: 3;
+}
+
+.centro{
+    display: flex;
+    flex: 8;
+}
+
+aside{
+    background-color: rgb(230, 230, 25);
+    flex: 4;
+}
+
+main{
+    background-color: rgb(143, 220, 243);
+    flex: 6;
+}
+
+footer{
+    background-color: rgb(123, 199, 123);
+    flex: 2;
+}
+
+@media (max-width: 660px){
+
+    .Contenedor{
+        height: auto;
+    }
+
+    .centro{
+        flex-direction: column;
+        flex: none;
+    }
+
+    aside{
+        flex: 1;
+        min-height: 150px;
+    }
+
+    main{
+        flex: 1;
+        min-height: 200px;
+    }
+}
